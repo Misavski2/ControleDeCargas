@@ -1,0 +1,34 @@
+@ControleDeCargas_HostAddress = https://localhost:7210
+
+GET {{ControleDeCargas_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{ControleDeCargas_HostAddress}}/api/treino
+
+###
+
+POST {{ControleDeCargas_HostAddress}}/api/treino
+Content-Type: application/json
+
+{
+  "NomeExercicio": "Agachamento",
+  "Peso": 300,
+  "Repeticoes": 5
+}
+
+###
+
+DELETE {{ControleDeCargas_HostAddress}}/api/treino/{967a0f14-8f4f-4f02-9fc4-08cc9e29258c}
+
+###
+
+POST {{ControleDeCargas_HostAddress}}/api/treino
+Content-Type: application/json
+
+{
+  
+}
+
+###
